@@ -307,3 +307,16 @@ To reproduce the experiments:
 6. Run the corresponding segmentation analysis, classification, XAI, and computational complexity notebooks as required.
 
 Some analysis procedures require trained checkpoints and extracted feature files. These files are not included in the repository and must be generated using the corresponding experimental procedures or provided separately.
+
+
+
+
+## Online Platform and Practical Availability
+
+To make this research project accessible beyond the research environment, **PulmoDetect** has also been deployed as an online platform:
+
+**Website:** https://healthtechailab.ir
+
+The online platform allows users and researchers to explore the system and evaluate its performance using sample or uploaded CT images. It provides an accessible environment for testing the implemented methods and examining their outputs.
+
+The platform is intended to support further research, evaluation, and development. With continued improvements and additional validation, the long-term goal is to advance PulmoDetect toward practical applications in pulmonary CT image analysis.
